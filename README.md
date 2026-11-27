@@ -7,7 +7,7 @@
 
 A layered **Employee Management System** built with **Core Java (Java 21)**, **JDBC**, **MySQL**, and a **vanilla HTML5 / CSS3 / Bootstrap 5 / JavaScript** frontend. It runs both as an **interactive Console CLI** and as a **zero-framework Web Dashboard** powered by Java's built-in `com.sun.net.httpserver.HttpServer`.
 
-**Author:** Sachin Gugale
+**Author:** Sachin Gugale 27
 
 ---
 
